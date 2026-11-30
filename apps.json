@@ -1,0 +1,42 @@
+{
+  "name": "Küchenplan",
+  "subtitle": "Rezepte sammeln und die Woche planen",
+  "description": "Private Update-Quelle für Küchenplan. Nur für Freunde gedacht.",
+  "iconURL": "https://raw.githubusercontent.com/GambleGuy/kuechenplan-releases/main/icon.png",
+  "website": "https://github.com/GambleGuy/kuechenplan-releases",
+  "tintColor": "#2F7D5B",
+  "apps": [
+    {
+      "name": "Küchenplan",
+      "bundleIdentifier": "de.mirco.kuechenplan",
+      "developerName": "Mirco",
+      "subtitle": "Rezepte, Wochenplan, Einkaufsliste",
+      "localizedDescription": "Rezepte sammeln und importieren, die Woche planen und die Einkaufsliste im Haushalt teilen.",
+      "iconURL": "https://raw.githubusercontent.com/GambleGuy/kuechenplan-releases/main/icon.png",
+      "tintColor": "#2F7D5B",
+      "category": "lifestyle",
+      "versions": [
+        {
+          "version": "1.0",
+          "buildVersion": "1",
+          "date": "2026-11-29",
+          "localizedDescription": "Erste Version.",
+          "downloadURL": "https://github.com/GambleGuy/kuechenplan-releases/releases/download/v1.0/Kuechenplan.ipa",
+          "size": 0,
+          "minOSVersion": "18.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [
+          "com.apple.security.application-groups"
+        ],
+        "privacy": {
+          "NSCameraUsageDescription": "Zum Scannen von Nährwerttabellen auf Verpackungen.",
+          "NSMicrophoneUsageDescription": "Für die Sprachsteuerung im Kochmodus („Weiter“, „Zurück“) und zum Diktieren der Einkaufsliste. Gehört wird nur, solange der Kochmodus oder das Diktat offen ist.",
+          "NSSpeechRecognitionUsageDescription": "Erkennt im Kochmodus Befehle wie „Weiter“ und „Zurück“ und diktierte Einträge für die Einkaufsliste, wenn möglich direkt auf dem iPhone."
+        }
+      }
+    }
+  ],
+  "news": []
+}
