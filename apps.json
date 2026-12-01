@@ -17,6 +17,15 @@
       "category": "lifestyle",
       "versions": [
         {
+          "version": "0.2",
+          "buildVersion": "202612011739",
+          "date": "2026-12-01",
+          "localizedDescription": "Kategorie gehackt, Portionen im Planer",
+          "downloadURL": "https://github.com/GambleGuy/kuechenplan-releases/releases/download/v0.2/Kuechenplan.ipa",
+          "size": 7445883,
+          "minOSVersion": "18.0"
+        },
+        {
           "version": "0.1",
           "buildVersion": "202611301903",
           "date": "2026-11-30",
