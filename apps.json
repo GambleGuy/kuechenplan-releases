@@ -17,6 +17,15 @@
       "category": "lifestyle",
       "versions": [
         {
+          "version": "0.5",
+          "buildVersion": "202612011834",
+          "date": "2026-12-01",
+          "localizedDescription": "Widget und Teilen mit SideStore",
+          "downloadURL": "https://github.com/GambleGuy/kuechenplan-releases/releases/download/v0.5/Kuechenplan.ipa",
+          "size": 6806762,
+          "minOSVersion": "18.0"
+        },
+        {
           "version": "0.4",
           "buildVersion": "202612011824",
           "date": "2026-12-01",
