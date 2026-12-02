@@ -17,6 +17,15 @@
       "category": "lifestyle",
       "versions": [
         {
+          "version": "0.7.21",
+          "buildVersion": "202612022241",
+          "date": "2026-12-02",
+          "localizedDescription": "Versionsstandanzeige in den Einstellungen",
+          "downloadURL": "https://github.com/GambleGuy/kuechenplan-releases/releases/download/v0.7.21/Kuechenplan.ipa",
+          "size": 7413207,
+          "minOSVersion": "18.0"
+        },
+        {
           "version": "0.7.2",
           "buildVersion": "202612022143",
           "date": "2026-12-02",
