@@ -17,6 +17,15 @@
       "category": "lifestyle",
       "versions": [
         {
+          "version": "0.7.2",
+          "buildVersion": "202612022143",
+          "date": "2026-12-02",
+          "localizedDescription": "Watch-App Test",
+          "downloadURL": "https://github.com/GambleGuy/kuechenplan-releases/releases/download/v0.7.2/Kuechenplan.ipa",
+          "size": 7410176,
+          "minOSVersion": "18.0"
+        },
+        {
           "version": "0.7",
           "buildVersion": "202612022005",
           "date": "2026-12-02",
