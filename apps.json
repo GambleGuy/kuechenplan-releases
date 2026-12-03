@@ -17,6 +17,15 @@
       "category": "lifestyle",
       "versions": [
         {
+          "version": "0.7.26",
+          "buildVersion": "202612032201",
+          "date": "2026-12-03",
+          "localizedDescription": "- Einkaufsliste: Im Halte-Menü gibt es jetzt „Umbenennen“ (Eintrag wandert in den passenden Bereich) und „Menge hinzufügen/ändern“. Beides geht offline und kommt bei Lea an.\n- Einkaufsliste: Kartoffelklöße und Knödel stehen jetzt im Kühlregal.\n- Einkaufsliste: Gemüse aus Glas oder Dose (Rotkohl, Rote Bete, Champignons), Sauerkraut und Cornichons stehen unter „Konserven & Gläser“.\n- „Immer da“: Wasser gilt jetzt auch für warmes, kaltes, heißes, lauwarmes und kochendes Wasser sowie Leitungswasser.",
+          "downloadURL": "https://github.com/GambleGuy/kuechenplan-releases/releases/download/v0.7.26/Kuechenplan.ipa",
+          "size": 7518305,
+          "minOSVersion": "18.0"
+        },
+        {
           "version": "0.7.25",
           "buildVersion": "202612031214",
           "date": "2026-12-03",
