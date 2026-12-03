@@ -17,6 +17,15 @@
       "category": "lifestyle",
       "versions": [
         {
+          "version": "0.7.22",
+          "buildVersion": "202612030151",
+          "date": "2026-12-03",
+          "localizedDescription": "Nährwerte-Scanner optimiert.",
+          "downloadURL": "https://github.com/GambleGuy/kuechenplan-releases/releases/download/v0.7.22/Kuechenplan.ipa",
+          "size": 7421349,
+          "minOSVersion": "18.0"
+        },
+        {
           "version": "0.7.21",
           "buildVersion": "202612022241",
           "date": "2026-12-02",
