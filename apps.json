@@ -17,6 +17,15 @@
       "category": "lifestyle",
       "versions": [
         {
+          "version": "0.7.25",
+          "buildVersion": "202612031214",
+          "date": "2026-12-03",
+          "localizedDescription": "- Die App öffnet nach einem Neustart wieder dort, wo du warst.\n- „Eigene Einheiten“ lassen sich mit einem X entfernen.\n- Neuer Hinweis beim Zuordnen von Lebensmitteln: verknüpft, nicht ersetzt.\n- Nährwert-Scan liest die 100-g-Spalte zuverlässiger.",
+          "downloadURL": "https://github.com/GambleGuy/kuechenplan-releases/releases/download/v0.7.25/Kuechenplan.ipa",
+          "size": 7478362,
+          "minOSVersion": "18.0"
+        },
+        {
           "version": "0.7.24",
           "buildVersion": "202612030344",
           "date": "2026-12-03",
