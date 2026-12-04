@@ -17,6 +17,15 @@
       "category": "lifestyle",
       "versions": [
         {
+          "version": "0.7.31",
+          "buildVersion": "202612042348",
+          "date": "2026-12-04",
+          "localizedDescription": "- Fehlende Startanimation wieder reingepatched",
+          "downloadURL": "https://github.com/GambleGuy/kuechenplan-releases/releases/download/v0.7.31/Kuechenplan.ipa",
+          "size": 7545272,
+          "minOSVersion": "18.0"
+        },
+        {
           "version": "0.7.30",
           "buildVersion": "202612041818",
           "date": "2026-12-04",
