@@ -17,6 +17,15 @@
       "category": "lifestyle",
       "versions": [
         {
+          "version": "0.7.30",
+          "buildVersion": "202612041818",
+          "date": "2026-12-04",
+          "localizedDescription": "- Rezept löschen: Das Foto und die Planer-Einträge des Rezepts (samt Resten) werden mit gelöscht.\n- neue Kategorie für Nüsse & Samen auf der Einkaufsliste",
+          "downloadURL": "https://github.com/GambleGuy/kuechenplan-releases/releases/download/v0.7.30/Kuechenplan.ipa",
+          "size": 7546158,
+          "minOSVersion": "18.0"
+        },
+        {
           "version": "0.7.29",
           "buildVersion": "202612041646",
           "date": "2026-12-04",
