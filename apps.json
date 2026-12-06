@@ -17,6 +17,15 @@
       "category": "lifestyle",
       "versions": [
         {
+          "version": "0.7.33",
+          "buildVersion": "202612061525",
+          "date": "2026-12-06",
+          "localizedDescription": "Scanner verbessert",
+          "downloadURL": "https://github.com/GambleGuy/kuechenplan-releases/releases/download/v0.7.33/Kuechenplan.ipa",
+          "size": 7589754,
+          "minOSVersion": "18.0"
+        },
+        {
           "version": "0.7.32",
           "buildVersion": "202612061311",
           "date": "2026-12-06",
