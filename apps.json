@@ -17,6 +17,15 @@
       "category": "lifestyle",
       "versions": [
         {
+          "version": "0.7.34",
+          "buildVersion": "202612061601",
+          "date": "2026-12-06",
+          "localizedDescription": "- Nährwert-Scan: Packungen mit zusätzlicher Spalte „je Stück“ (z. B. Kinder Schoko-Bons) werden jetzt richtig gelesen\n- Kamera vibriert kurz beim Auslösen",
+          "downloadURL": "https://github.com/GambleGuy/kuechenplan-releases/releases/download/v0.7.34/Kuechenplan.ipa",
+          "size": 7592405,
+          "minOSVersion": "18.0"
+        },
+        {
           "version": "0.7.33",
           "buildVersion": "202612061525",
           "date": "2026-12-06",
