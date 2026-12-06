@@ -17,6 +17,15 @@
       "category": "lifestyle",
       "versions": [
         {
+          "version": "0.7.32",
+          "buildVersion": "202612061311",
+          "date": "2026-12-06",
+          "localizedDescription": "- Einkaufsliste „Nach Rezept“: Über „…“ lässt sich ein Rezept von der Liste nehmen (mit Rückfrage). Geteilte Zutaten verlieren nur die Menge dieses Rezepts, oder alles über „Auch geteilte Zutaten ganz entfernen“.\n- Neues Feld „Zusatz“ (z. B. „mit Pommes“) beim Rezept: steht klein unter dem Titel und erscheint im Planer, Tracking, Widget, Siri und in der Suche.",
+          "downloadURL": "https://github.com/GambleGuy/kuechenplan-releases/releases/download/v0.7.32/Kuechenplan.ipa",
+          "size": 7588568,
+          "minOSVersion": "18.0"
+        },
+        {
           "version": "0.7.31",
           "buildVersion": "202612042348",
           "date": "2026-12-04",
