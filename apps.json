@@ -17,6 +17,15 @@
       "category": "lifestyle",
       "versions": [
         {
+          "version": "0.7.35",
+          "buildVersion": "202612061656",
+          "date": "2026-12-06",
+          "localizedDescription": "Zuordnungsproblem bei (\"Variante\") gelöst",
+          "downloadURL": "https://github.com/GambleGuy/kuechenplan-releases/releases/download/v0.7.35/Kuechenplan.ipa",
+          "size": 7595440,
+          "minOSVersion": "18.0"
+        },
+        {
           "version": "0.7.34",
           "buildVersion": "202612061601",
           "date": "2026-12-06",
