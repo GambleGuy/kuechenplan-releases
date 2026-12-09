@@ -17,6 +17,15 @@
       "category": "lifestyle",
       "versions": [
         {
+          "version": "0.7.37",
+          "buildVersion": "202612091631",
+          "date": "2026-12-09",
+          "localizedDescription": "• Neu: Rezepte entdecken (Einstellungen → „Rezepte entdecken“). Hier lassen sich die Rezepte des Entwicklers durchsuchen und in den eigenen Haushalt kopieren.\n• Kopiert wird immer eine eigene Fassung. Fehlende Lebensmittel werden mit übernommen, Rezepte mit gleichem Titel übersprungen, das Foto wird als eigene Datei angelegt.\n• Bewertung, Notiz und Sammlungen bleiben beim Original.\n• Nur in normalen Haushalten sichtbar, nicht im Entwickler-Haushalt.\n• Neu: Wird ein kopiertes Rezept im Original geändert, zeigt die Kopie unter dem Titel die Marke „Original aktualisiert“. Per Tipp lässt sich die Kopie aktualisieren (Titel, Portionen, Zutaten, Zubereitung, Foto; Bewertung, Notiz, Tags und Sammlungen bleiben) oder der Hinweis ausblenden.",
+          "downloadURL": "https://github.com/GambleGuy/kuechenplan-releases/releases/download/v0.7.37/Kuechenplan.ipa",
+          "size": 7721769,
+          "minOSVersion": "18.0"
+        },
+        {
           "version": "0.7.36",
           "buildVersion": "202612061724",
           "date": "2026-12-06",
