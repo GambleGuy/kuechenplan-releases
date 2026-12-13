@@ -17,6 +17,15 @@
       "category": "lifestyle",
       "versions": [
         {
+          "version": "0.7.38",
+          "buildVersion": "202612131953",
+          "date": "2026-12-13",
+          "localizedDescription": "Release ohne Watch-App",
+          "downloadURL": "https://github.com/GambleGuy/kuechenplan-releases/releases/download/v0.7.38/Kuechenplan.ipa",
+          "size": 7077597,
+          "minOSVersion": "18.0"
+        },
+        {
           "version": "0.7.37",
           "buildVersion": "202612091631",
           "date": "2026-12-09",
