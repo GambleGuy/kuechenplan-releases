@@ -273,12 +273,12 @@
       "category": "utilities",
       "versions": [
         {
-          "version": "2.3.2",
-          "buildVersion": "202612161448",
+          "version": "2.3.1.3",
+          "buildVersion": "202612161509",
           "date": "2026-12-16",
-          "localizedDescription": "WireGuard als Ersatz für LocalDevVPN: em_proxy läuft in AltStore Watch selbst. Profil unter Einstellungen → DEBUG → „WireGuard-Profil teilen“. LocalDevVPN geht weiterhin.",
-          "downloadURL": "https://github.com/GambleGuy/kuechenplan-releases/releases/download/altstore-watch-2/AltStore-Watch_v1.1.0.ipa",
-          "size": 43007056,
+          "localizedDescription": "WireGuard als Ersatz für LocalDevVPN: em_proxy läuft in AltStore Watch selbst. Profil unter Einstellungen → DEBUG → „WireGuard-Profil teilen“. LocalDevVPN geht weiterhin. Neues Icon mit WireGuard-Symbol.",
+          "downloadURL": "https://github.com/GambleGuy/kuechenplan-releases/releases/download/altstore-watch-2/AltStore-Watch_v2.3.1.3.ipa",
+          "size": 43032099,
           "minOSVersion": "17.4"
         },
         {
