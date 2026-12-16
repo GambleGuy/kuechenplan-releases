@@ -273,6 +273,15 @@
       "category": "utilities",
       "versions": [
         {
+          "version": "2.3.1.5",
+          "buildVersion": "202612161827",
+          "date": "2026-12-16",
+          "localizedDescription": "Einrichtung erkennt WireGuard und zeigt es an. „WireGuard-Profil teilen…“ nur noch in den Einstellungen, mit Hinweis und passender Optik.",
+          "downloadURL": "https://github.com/GambleGuy/kuechenplan-releases/releases/download/altstore-watch-wireguard-1/AltStore-Watch_v2.3.1.5.ipa",
+          "size": 43084379,
+          "minOSVersion": "17.4"
+        },
+        {
           "version": "2.3.1.4",
           "buildVersion": "202612161759",
           "date": "2026-12-16",
