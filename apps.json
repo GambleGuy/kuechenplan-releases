@@ -17,6 +17,15 @@
       "category": "lifestyle",
       "versions": [
         {
+          "version": "0.7.41",
+          "buildVersion": "202612160450",
+          "date": "2026-12-16",
+          "localizedDescription": "Watch-App Release für GitHub Source",
+          "downloadURL": "https://github.com/GambleGuy/kuechenplan-releases/releases/download/v0.7.41/Kuechenplan.ipa",
+          "size": 7734679,
+          "minOSVersion": "18.0"
+        },
+        {
           "version": "0.7.38",
           "buildVersion": "202612131953",
           "date": "2026-12-13",
