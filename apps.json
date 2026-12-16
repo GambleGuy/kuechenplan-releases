@@ -252,6 +252,37 @@
           "NSSpeechRecognitionUsageDescription": "Erkennt im Kochmodus Befehle wie „Weiter“ und „Zurück“ und diktierte Einträge für die Einkaufsliste, wenn möglich direkt auf dem iPhone."
         }
       }
+    },
+    {
+      "name": "AltStore Watch",
+      "bundleIdentifier": "de.mirco.altstore",
+      "developerName": "Mirco (Fork von AltStore Classic)",
+      "subtitle": "AltStore Classic mit Apple-Watch-Unterstützung",
+      "localizedDescription": "Inoffizieller Fork von AltStore Classic (AGPL-3.0). Signiert Watch-Apps mit, registriert die gekoppelte Uhr und überträgt die Watch-App direkt auf die Uhr. Wird über das offizielle AltStore Classic installiert und verlängert. Quellcode auf Anfrage.",
+      "iconURL": "https://raw.githubusercontent.com/GambleGuy/kuechenplan-releases/main/altstore-watch.png",
+      "tintColor": "#018084",
+      "category": "utilities",
+      "versions": [
+        {
+          "version": "2.3.1",
+          "buildVersion": "WIRD-NACH-DEM-UPLOAD-EINGETRAGEN",
+          "date": "2026-12-16",
+          "localizedDescription": "Erste Fassung mit Apple-Watch-Unterstützung.",
+          "downloadURL": "https://github.com/GambleGuy/kuechenplan-releases/releases/download/altstore-watch-1/AltStore-Watch.ipa",
+          "size": 0,
+          "minOSVersion": "15.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [
+          "com.apple.security.application-groups",
+          "get-task-allow",
+          "keychain-access-groups"
+        ],
+        "privacy": {
+          "NSLocalNetworkUsageDescription": "AltStore uses the local network to find and communicate with AltServer."
+        }
+      }
     }
   ],
   "news": []
