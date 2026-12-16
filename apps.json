@@ -265,19 +265,18 @@
       "versions": [
         {
           "version": "2.3.1",
-          "buildVersion": "WIRD-NACH-DEM-UPLOAD-EINGETRAGEN",
+          "buildVersion": "202612160445",
           "date": "2026-12-16",
           "localizedDescription": "Erste Fassung mit Apple-Watch-Unterstützung.",
-          "downloadURL": "https://github.com/GambleGuy/kuechenplan-releases/releases/download/altstore-watch-1/AltStore-Watch.ipa",
-          "size": 0,
-          "minOSVersion": "15.0"
+          "downloadURL": "https://github.com/GambleGuy/kuechenplan-releases/releases/download/altstore-watch-1/AltStore-Watch_v1.0.0.ipa",
+          "size": 42920238,
+          "minOSVersion": "17.4"
         }
       ],
       "appPermissions": {
         "entitlements": [
           "com.apple.security.application-groups",
-          "get-task-allow",
-          "keychain-access-groups"
+          "get-task-allow"
         ],
         "privacy": {
           "NSLocalNetworkUsageDescription": "AltStore uses the local network to find and communicate with AltServer."
