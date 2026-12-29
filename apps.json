@@ -17,6 +17,15 @@
       "category": "lifestyle",
       "versions": [
         {
+          "version": "0.7.44",
+          "buildVersion": "202612291530",
+          "date": "2026-12-29",
+          "localizedDescription": "Neu: Profil → „Ergibt-Mengen“ zeigt alle hinterlegten Umrechnungen trocken → zubereitet an einem Ort, mit Ändern, Entfernen und Hinzufügen.",
+          "downloadURL": "https://github.com/GambleGuy/kuechenplan-releases/releases/download/v0.7.44/Kuechenplan.ipa",
+          "size": 8051350,
+          "minOSVersion": "18.0"
+        },
+        {
           "version": "0.7.43",
           "buildVersion": "202612291458",
           "date": "2026-12-29",
