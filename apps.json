@@ -17,6 +17,15 @@
       "category": "lifestyle",
       "versions": [
         {
+          "version": "0.7.42",
+          "buildVersion": "202612291439",
+          "date": "2026-12-29",
+          "localizedDescription": "Neu\n• Gewürzmischungen: Im Profil gibt es jetzt ein eigenes Werkzeug für Gewürzmischungen. Jede Mischung besteht aus Bestandteilen mit Menge und Einheit (TL, EL, g, Prise, Teil). Die Mischung steht danach auch bei den Zutaten zur Auswahl und in den Vorschlägen. Nährwerte werden berechnet, sobald alle Bestandteile zugeordnet sind. Auf Geräten mit lokaler Apple-KI kann ein Assistent Mischungen vorschlagen oder überarbeiten.\n• Mengenrechner: Im Profil unter „Immer da“. Eigene Verhältnisse (z. B. Reis, Pizzateig, Vinaigrette) rechnen alle Zutaten hoch, wenn man eine Menge ändert. Dazu kommt ein freier Dreisatz.\n• Planer: Beim Würfeln gibt es jetzt „zurück zum vorherigen Rezept“.\n\nVerbessert\n• Eigene Einheiten: Beim Anlegen werden schon genutzte Einheiten vorgeschlagen, damit nicht „Scheibe“ und „Scheiben“ doppelt entstehen. Geändert wird nur auf Tipp.",
+          "downloadURL": "https://github.com/GambleGuy/kuechenplan-releases/releases/download/v0.7.42/Kuechenplan.ipa",
+          "size": 8000251,
+          "minOSVersion": "18.0"
+        },
+        {
           "version": "0.7.41",
           "buildVersion": "202612160450",
           "date": "2026-12-16",
